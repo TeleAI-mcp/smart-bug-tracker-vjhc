@@ -1,2 +1,3 @@
-# smart-bug-tracker-vjhc
-A bug and issue tracking system for modern development workflows
+# Smart Bug Tracker Vjhc
+
+A bug and issue tracking system for modern development workflows.
